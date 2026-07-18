@@ -71,9 +71,9 @@
 
 | Entity | type | domain | function | method |
 |--------|------|--------|----------|--------|
-| pangguanqun-perspective | skill | history.fr, historiography | fn.simulate | historiography, concept-archaeology, balance |
-| xing-laishun-perspective | skill | history.de, modernization | fn.simulate | periodization, economic-primacy, institution-policy |
-| zhan_na-perspective | skill | history.fr, modern-society | fn.simulate | regional-lens, power-game, institution |
+| xxx | skill | history.fr, historiography | fn.simulate | historiography, concept-archaeology, balance |
+| xxx | skill | history.de, modernization | fn.simulate | periodization, economic-primacy, institution-policy |
+| xxx | skill | history.fr, modern-society | fn.simulate | regional-lens, power-game, institution |
 
 召集流程：ZDZ 列姓名+领域+方向清单 → 用户挑 → 召集选中的.
 常态不进 routing，只在用户显式要求历史学家模拟时触发.
