@@ -1,0 +1,124 @@
+{
+  "period_label": "奠基期_2005-2009",
+  "core_concepts": [
+    {
+      "concept": "莫普司法改革",
+      "gloss": "Maupeou judicial reform",
+      "papers_using": [
+        "莫普司法改革与法国旧制度的崩溃"
+      ]
+    },
+    {
+      "concept": "观念的社会史",
+      "gloss": "social history of ideas",
+      "papers_using": [
+        "自下而上：罗伯特·达恩顿的法国启蒙运动研究"
+      ]
+    },
+    {
+      "concept": "格拉布街文人",
+      "gloss": "Grub Street writers",
+      "papers_using": [
+        "自下而上：罗伯特·达恩顿的法国启蒙运动研究"
+      ]
+    },
+    {
+      "concept": "自下而上的历史",
+      "gloss": "history from below",
+      "papers_using": [
+        "自下而上：罗伯特·达恩顿的法国启蒙运动研究",
+        "西方九位著名新史学家对话"
+      ]
+    }
+  ],
+  "thematic_clusters": [
+    {
+      "name": "旧制度与法国大革命",
+      "papers": [
+        "莫普司法改革与法国旧制度的崩溃",
+        "自下而上：罗伯特·达恩顿的法国启蒙运动研究"
+      ]
+    },
+    {
+      "name": "新史学方法论",
+      "papers": [
+        "自下而上：罗伯特·达恩顿的法国启蒙运动研究",
+        "西方九位著名新史学家对话"
+      ]
+    }
+  ],
+  "methodological_approach": {
+    "dominant_methods": [
+      "观念的社会史",
+      "自下而上的视角",
+      "书籍史",
+      "微观史",
+      "比较研究",
+      "跨学科方法（借鉴人类学、社会学）"
+    ],
+    "source_types": [
+      "档案材料（纳沙泰尔印刷公司档案）",
+      "警方档案",
+      "禁书/非法出版物",
+      "小册子",
+      "私人通信",
+      "书籍拍卖目录"
+    ],
+    "analytical_scale": "社会网络结构与个体经历相结合，兼顾宏观制度与微观个案"
+  },
+  "key_influences": [
+    {
+      "scholar": "罗伯特·达恩顿",
+      "school": "新史学/观念的社会史",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "皮埃尔·布迪厄",
+      "school": "社会学",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "彼得·盖伊",
+      "school": "启蒙运动研究",
+      "direction": "criticized"
+    },
+    {
+      "scholar": "弗朗索瓦·孚雷",
+      "school": "法国革命修正派",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "马克·布洛赫",
+      "school": "年鉴学派",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "阿尔弗雷德·科本",
+      "school": "法国革命修正派",
+      "direction": "criticized"
+    }
+  ],
+  "transition_signals": [
+    "莫普改革构成了旧制度末年重要的政治转折",
+    "莫普改革失败将法国君主制封锁在了自身的矛盾中",
+    "达恩顿的研究改变了启蒙运动研究的方向",
+    "新史学内部对心态史、政治史、证据观念进行了重新审视"
+  ],
+  "representative_quotes": [
+    {
+      "quote": "莫普改革处在旧制度末年政治的转折点上，理解它有助于我们以新的角度思考旧制度的崩溃与大革命的来临。",
+      "source": "庞冠群，《莫普司法改革与法国旧制度的崩溃》",
+      "what_it_shows": "强调莫普改革作为旧制度崩溃关键转折点的历史意义"
+    },
+    {
+      "quote": "达恩顿将‘18世纪哲学家的天城’拉回到地面，将启蒙运动嵌入至社会生活中，实现了‘自上而下的启蒙运动’研究。",
+      "source": "庞冠群，《自下而上：罗伯特·达恩顿的法国启蒙运动研究》",
+      "what_it_shows": "概括达恩顿自下而上研究启蒙运动的方法论创新"
+    },
+    {
+      "quote": "新史学在很大程度上产生于反对19世纪实证史学的斗争中，它倡导用以问题为导向的史学代替那种发现事实、叙述事件的史学。",
+      "source": "庞冠群，《西方九位著名新史学家对话》",
+      "what_it_shows": "揭示新史学对传统实证史学的批判与超越"
+    }
+  ]
+}

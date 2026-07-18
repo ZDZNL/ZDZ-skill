@@ -1,0 +1,11 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Archives
+*.zip
+
+# Large binaries
+*.pdf
+*.db

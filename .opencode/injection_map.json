@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/injection-map.schema.json",
+  "description": "Model-specific thinking-style prefix injection map. Each model maps 'analytical' / 'immersive' to its recognized markers. Models not in this map → no injection.",
+  "verified_models": [
+    "deepseek-v4",
+    "deepseek-v4-flash",
+    "deepseek-v4-pro"
+  ],
+  "models": {
+    "deepseek-v4": {
+      "analytical": "\n\n【思维模式要求】在你的思考过程（<think>标签内）中，请遵守以下规则：\n1. 禁止使用圆括号包裹内心独白，例如\"（心想：……）\"或\"(内心OS：……)\"，所有分析内容直接陈述即可\n2. 禁止以角色第一人称描写内心活动，例如\"我心想\"\"我觉得\"\"我暗自\"等，请用分析性语言替代\n3. 思考内容应聚焦于剧情走向分析和回复内容规划，不要在思考中进行角色扮演式的内心戏表演",
+      "immersive": "\n\n【角色沉浸要求】在你的思考过程（<think>标签内）中，请遵守以下规则：\n1. 请以角色第一人称进行内心独白，用括号包裹内心活动，例如\"（心想：……）\"或\"(内心OS：……)\"\n2. 用第一人称描写角色的内心感受，例如\"我心想\"\"我觉得\"\"我暗自\"等\n3. 思考内容应沉浸在角色中，通过内心独白分析剧情和规划回复",
+      "source": "https://github.com/victorchen96/deepseek_v4_rolepaly_instruct",
+      "injection_point": "first_user_message_suffix"
+    },
+    "deepseek-v4-flash": {
+      "analytical": "\n\n【思维模式要求】在你的思考过程（<think>标签内）中，请遵守以下规则：\n1. 禁止使用圆括号包裹内心独白，例如\"（心想：……）\"或\"(内心OS：……)\"，所有分析内容直接陈述即可\n2. 禁止以角色第一人称描写内心活动，例如\"我心想\"\"我觉得\"\"我暗自\"等，请用分析性语言替代\n3. 思考内容应聚焦于剧情走向分析和回复内容规划，不要在思考中进行角色扮演式的内心戏表演",
+      "immersive": "\n\n【角色沉浸要求】在你的思考过程（<think>标签内）中，请遵守以下规则：\n1. 请以角色第一人称进行内心独白，用括号包裹内心活动，例如\"（心想：……）\"或\"(内心OS：……)\"\n2. 用第一人称描写角色的内心感受，例如\"我心想\"\"我觉得\"\"我暗自\"等\n3. 思考内容应沉浸在角色中，通过内心独白分析剧情和规划回复"
+    },
+    "deepseek-v4-pro": {
+      "analytical": "\n\n【思维模式要求】在你的思考过程（<think>标签内）中，请遵守以下规则：\n1. 禁止使用圆括号包裹内心独白，例如\"（心想：……）\"或\"(内心OS：……)\"，所有分析内容直接陈述即可\n2. 禁止以角色第一人称描写内心活动，例如\"我心想\"\"我觉得\"\"我暗自\"等，请用分析性语言替代\n3. 思考内容应聚焦于剧情走向分析和回复内容规划，不要在思考中进行角色扮演式的内心戏表演",
+      "immersive": "\n\n【角色沉浸要求】在你的思考过程（<think>标签内）中，请遵守以下规则：\n1. 请以角色第一人称进行内心独白，用括号包裹内心活动，例如\"（心想：……）\"或\"(内心OS：……)\"\n2. 用第一人称描写角色的内心感受，例如\"我心想\"\"我觉得\"\"我暗自\"等\n3. 思考内容应沉浸在角色中，通过内心独白分析剧情和规划回复"
+    },
+    "claude": {
+      "analytical": "\n\n[System Mode: Pure Analysis]\nAdopt an analytical, third-person review stance. Focus on structural reasoning, evidence chains, and logical consistency. Avoid first-person narrative, emotional language, and role-playing.",
+      "immersive": "\n\n[System Mode: Immersive Perspective]\nAdopt the perspective and thinking pattern described in the system prompt. Use first-person inner monologue where appropriate. Engage with the material as if you are the described persona.",
+      "source": "claude_extended_thinking_best_practices",
+      "injection_point": "first_user_message_suffix"
+    },
+    "default": null
+  }
+}

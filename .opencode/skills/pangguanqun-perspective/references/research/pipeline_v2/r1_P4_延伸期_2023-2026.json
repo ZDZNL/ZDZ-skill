@@ -1,0 +1,164 @@
+{
+  "period_label": "延伸期_2023-2026",
+  "core_concepts": [
+    {
+      "concept": "境地",
+      "gloss": "milieu (human environment including natural and man-made surroundings)",
+      "papers_using": [
+        "[2024] “境地”、周期与文明特性——布罗代尔历史理论刍议"
+      ]
+    },
+    {
+      "concept": "经济世界",
+      "gloss": "économie-monde (world-economy, a self-sufficient economic region with a center and peripheries)",
+      "papers_using": [
+        "[2024] “境地”、周期与文明特性——布罗代尔历史理论刍议"
+      ]
+    },
+    {
+      "concept": "长时段",
+      "gloss": "longue durée (long-term historical structures and slow change)",
+      "papers_using": [
+        "[2024] “境地”、周期与文明特性——布罗代尔历史理论刍议"
+      ]
+    },
+    {
+      "concept": "近代早期",
+      "gloss": "Early Modern (historical period roughly 1500-1800, used as a world history periodization term)",
+      "papers_using": [
+        "[2025] 世界近代史教学中的历史分期问题"
+      ]
+    },
+    {
+      "concept": "历史分期",
+      "gloss": "historical periodization (division of history into periods, often based on European experiences)",
+      "papers_using": [
+        "[2025] 世界近代史教学中的历史分期问题",
+        "[2026] 西方通史书写的广博与偏狭——以《新编剑桥世界近代史》为例"
+      ]
+    },
+    {
+      "concept": "欧洲中心主义",
+      "gloss": "Eurocentrism (viewing world history from a European perspective, often universalizing European experiences)",
+      "papers_using": [
+        "[2026] 西方通史书写的广博与偏狭——以《新编剑桥世界近代史》为例"
+      ]
+    },
+    {
+      "concept": "总体史",
+      "gloss": "total history (comprehensive history covering all aspects of society, economy, culture, etc.)",
+      "papers_using": [
+        "[2026] 西方通史书写的广博与偏狭——以《新编剑桥世界近代史》为例"
+      ]
+    },
+    {
+      "concept": "现在主义",
+      "gloss": "presentism (a temporal regime where the present dominates, making the past and future less relevant)",
+      "papers_using": [
+        "[2025] 阿尔托赫教授在北京大学历史系的演讲（译）"
+      ]
+    }
+  ],
+  "thematic_clusters": [
+    {
+      "name": "布罗代尔的历史理论",
+      "papers": [
+        "[2024] “境地”、周期与文明特性——布罗代尔历史理论刍议"
+      ]
+    },
+    {
+      "name": "世界近代史分期与教学",
+      "papers": [
+        "[2025] 世界近代史教学中的历史分期问题"
+      ]
+    },
+    {
+      "name": "西方通史编纂的批判",
+      "papers": [
+        "[2026] 西方通史书写的广博与偏狭——以《新编剑桥世界近代史》为例"
+      ]
+    },
+    {
+      "name": "历史时间与历史性体制",
+      "papers": [
+        "[2025] 阿尔托赫教授在北京大学历史系的演讲（译）"
+      ]
+    }
+  ],
+  "methodological_approach": {
+    "dominant_methods": [
+      "概念史分析",
+      "文本细读",
+      "比较历史分析",
+      "跨学科借鉴（地理学、经济学、人类学）",
+      "批判性文献综述"
+    ],
+    "source_types": [
+      "史学理论著作",
+      "通史编纂著作",
+      "学术演讲",
+      "教学参考材料"
+    ],
+    "analytical_scale": "宏观（长时段、全球史、文明比较）与中观（国别史、分期问题）相结合"
+  },
+  "key_influences": [
+    {
+      "scholar": "费尔南·布罗代尔",
+      "school": "年鉴学派",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "吕西安·费弗尔",
+      "school": "年鉴学派",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "雅克·勒高夫",
+      "school": "年鉴学派",
+      "direction": "engaged_with"
+    },
+    {
+      "scholar": "阿克顿",
+      "school": "兰克史学传统",
+      "direction": "criticized"
+    },
+    {
+      "scholar": "C.R.埃尔顿",
+      "school": "剑桥学派",
+      "direction": "criticized"
+    },
+    {
+      "scholar": "弗朗索瓦·阿尔托赫",
+      "school": "法国历史哲学/古代史",
+      "direction": "engaged_with"
+    }
+  ],
+  "transition_signals": [
+    "从布罗代尔的历史理论转向世界近代史分期问题的教学讨论",
+    "从分期问题转向对西方通史编纂的批判性分析",
+    "从宏观历史理论转向对历史时间体制的哲学反思",
+    "从欧洲中心叙事转向全球史视角的批判"
+  ],
+  "representative_quotes": [
+    {
+      "quote": "境地概念意味着它与人类紧密联系，不可分离。",
+      "source": "[2024] “境地”、周期与文明特性——布罗代尔历史理论刍议",
+      "what_it_shows": "布罗代尔强调人与环境的互动，而非简单的环境决定论。"
+    },
+    {
+      "quote": "世界近代史的分期既形成了一些基本共识，又仍存在一些模糊不清、存在分歧的问题，有待进一步研究。",
+      "source": "[2025] 世界近代史教学中的历史分期问题",
+      "what_it_shows": "历史分期是教学与研究中的关键问题，存在争议和开放性。"
+    },
+    {
+      "quote": "《新编》既广博，又偏狭：其偏狭主要源于作者们的时代局限；其广博之处或为读者提供了鲜为人知的历史细节。",
+      "source": "[2026] 西方通史书写的广博与偏狭——以《新编剑桥世界近代史》为例",
+      "what_it_shows": "对西方通史编纂成就与局限的辩证评价。"
+    },
+    {
+      "quote": "我们现在是否正在进入一种新的时间或历史体制？我们还会恢复以未来为核心的时间框架吗？我认为，我们也不再可能恢复以过去为核心的时间框架了。",
+      "source": "[2025] 阿尔托赫教授在北京大学历史系的演讲（译）",
+      "what_it_shows": "对当代历史时间体制变化的反思，从未来主义转向现在主义。"
+    }
+  ]
+}
